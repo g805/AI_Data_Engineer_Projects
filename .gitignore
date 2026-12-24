@@ -1,3 +1,21 @@
+<<<<<<< HEAD
 
 .venv/
 .vscode/
+=======
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+<<<<<<< HEAD
+>>>>>>> 9a23a86 (RAG)
+=======
+Vector/
+>>>>>>> 384bc8d (Add RAG implementation)
