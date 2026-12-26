@@ -1,0 +1,24 @@
+[project]
+name = "langchain-fundamentals"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "g805", email = "gautam280898@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "ddgs>=9.16.1",
+    "langchain>=1.7.1",
+    "langchain-community>=0.4.2",
+    "langchain-openai>=1.8.11",
+    "load-dotenv>=0.1.0",
+    "wikipedia>=1.4.0",
+]
+
+[project.scripts]
+langchain-fundamentals = "langchain_fundamentals:main"
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"
