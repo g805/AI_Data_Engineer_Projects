@@ -1,0 +1,25 @@
+[project]
+name = "mcp-masterclass"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "g805", email = "gautam280898@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "agentic-terminal>=0.1.0",
+    "dotenv>=0.9.9",
+    "fastmcp>=3.2.4,<4.0.0",
+    "gk-agentic-terminal>=0.1.0",
+    "langchain>=1.2.17",
+    "langchain-mcp-adapters>=0.2.2",
+    "mcp>=1.27.0,<2.0.0",
+]
+
+[project.scripts]
+mcp-masterclass = "mcp_masterclass:main"
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"

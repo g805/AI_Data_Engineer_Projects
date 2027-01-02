@@ -1,0 +1,2 @@
+[console_scripts]
+gk_agentic_terminal = gk_agentic_terminal.main:main

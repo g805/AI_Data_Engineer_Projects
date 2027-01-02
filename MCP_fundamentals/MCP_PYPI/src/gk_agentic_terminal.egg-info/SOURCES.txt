@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+src/gk_agentic_terminal/__init__.py
+src/gk_agentic_terminal/main.py
+src/gk_agentic_terminal/tools.py
+src/gk_agentic_terminal.egg-info/PKG-INFO
+src/gk_agentic_terminal.egg-info/SOURCES.txt
+src/gk_agentic_terminal.egg-info/dependency_links.txt
+src/gk_agentic_terminal.egg-info/entry_points.txt
+src/gk_agentic_terminal.egg-info/requires.txt
+src/gk_agentic_terminal.egg-info/top_level.txt
